@@ -3598,5 +3598,18 @@ window.RITVIK_CATALOG = [
     "width": 1529,
     "height": 1600,
     "slug": "thyme-puff-pastry-bites"
+  },
+  {
+    "id": 243,
+    "src": "/images/IMG_20261127_27 Nov 2026_Orange Chocolate Chip Cookie_orange zest-chocolate orange topping_3051_3024.jpeg",
+    "name": "Orange Chocolate Chip Cookie",
+    "date": "27 Nov 2026",
+    "ingredients": [
+      "orange zest",
+      "chocolate orange topping"
+    ],
+    "category": "baking",
+    "width": 3024,
+    "height": 3051
   }
 ];
