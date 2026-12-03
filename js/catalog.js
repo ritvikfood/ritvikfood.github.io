@@ -3610,6 +3610,7 @@ window.RITVIK_CATALOG = [
     ],
     "category": "baking",
     "width": 3024,
-    "height": 3051
+    "height": 3051,
+    "slug": "orange-chocolate-chip-cookie"
   }
 ];
