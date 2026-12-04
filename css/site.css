@@ -126,8 +126,8 @@ kbd { color: var(--muted); border: 1px solid var(--line); border-radius: 5px; pa
 .filter { white-space: nowrap; border: 0; border-radius: 999px; background: transparent; padding: 8px 13px; color: var(--muted); cursor: pointer; font-size: 13px; }
 .filter.active { background: var(--ink); color: white; }
 .sort-control select { border: 0; background: transparent; color: var(--ink); cursor: pointer; font-size: 13px; }
-.gallery { columns: 4; column-gap: 18px; }
-.dish-card { break-inside: avoid; margin: 0 0 26px; display: inline-block; width: 100%; cursor: pointer; position: relative; }
+.gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: start; gap: 26px 18px; }
+.dish-card { cursor: pointer; position: relative; }
 .dish-card .image-shell { border-radius: var(--radius); aspect-ratio: var(--ratio, 4 / 5); position: relative; }
 .dish-card .image-shell::after { content: ""; position: absolute; inset: 50% 0 0; background: linear-gradient(transparent, rgba(20,15,12,.72)); opacity: 0; transition: opacity .3s; }
 .dish-card:hover .image-shell::after, .dish-card:focus-within .image-shell::after { opacity: 1; }
@@ -184,7 +184,7 @@ footer p:last-child { text-align: right; }
   .hero { grid-template-columns: 1fr .72fr; }
   .hero-visual { min-height: 520px; }
   .latest-grid { grid-template-columns: repeat(2, 1fr); }
-  .gallery { columns: 3; }
+  .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .filter-bar { grid-template-columns: 1fr auto; }
   .filters { grid-row: 2; grid-column: 1 / -1; }
 }
@@ -234,8 +234,7 @@ footer p:last-child { text-align: right; }
   .filter { min-height: 40px; padding: 8px 15px; background: rgba(255,253,248,.64); border: 1px solid var(--line); }
   .filter.active { border-color: var(--ink); }
   kbd { display: none; }
-  .gallery { columns: 2; column-gap: 12px; }
-  .dish-card { margin-bottom: 20px; }
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 12px; }
   .dish-card .image-shell { border-radius: 13px; }
   .dish-card-copy { margin: 10px 2px 0; }
   .dish-card-copy h3 { font-size: 18px; }
@@ -277,7 +276,7 @@ footer p:last-child { text-align: right; }
 }
 
 @media (max-width: 430px) {
-  .gallery { columns: 1; }
+  .gallery { grid-template-columns: minmax(0, 1fr); }
   .latest-grid { grid-template-columns: 1fr 1fr; }
   .hero-visual { min-height: 390px; }
   .dish-card-copy h3 { font-size: 21px; }
